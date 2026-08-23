@@ -1,0 +1,7 @@
+{
+  "name": "Golden Arches Express",
+  "description": "High-converting fast-food web experience featuring interactive menu, live deals, store locator, nutrition calculator, rewards loyalty hub, and AI meal recommendations.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
